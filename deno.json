@@ -1,0 +1,19 @@
+{
+  "tasks": {
+    "dev": "deno run --watch main.ts"
+  },
+  "imports": {
+    "@lightpanda/browser": "npm:@lightpanda/browser@^1.2.0",
+    "@modelcontextprotocol/sdk": "npm:@modelcontextprotocol/sdk@^1.28.0",
+    "@std/assert": "jsr:@std/assert@1",
+    "@zod/zod": "jsr:@zod/zod@^4.3.6",
+    "cheerio": "npm:cheerio@^1.2.0",
+    "playwright": "npm:playwright@^1.58.2",
+    "playwright-core": "npm:playwright-core@^1.58.2"
+  },
+  "nodeModulesDir": "auto",
+  "allowScripts": [
+    "npm:@lightpanda/browser",
+    "npm:add"
+  ]
+}
